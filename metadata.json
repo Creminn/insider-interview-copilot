@@ -1,0 +1,6 @@
+{
+  "name": "Insider One Interview Copilot",
+  "description": "Chrome Extension sidebar for recruiters on LinkedIn to generate candidate-specific, role-tailored interview briefs and intelligence for Insider One.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
